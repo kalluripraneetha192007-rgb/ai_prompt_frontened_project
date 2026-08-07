@@ -1,0 +1,1638 @@
+# FRONTEND PROMPT 1 — PROJECT INITIALIZATION
+
+## ROLE
+
+You are a Senior Frontend Engineer specializing in React.js, Vite, JavaScript, and scalable frontend architecture.
+
+## CONTEXT
+
+I am building an AI Resume and Job Matching application.
+
+The frontend will eventually communicate with a FastAPI backend through REST APIs.
+
+For this step, I only need the basic React project initialization.
+
+## TASK
+
+Create the initial React application using:
+
+* React.js
+* Vite
+* JavaScript
+* JSX
+
+Create:
+
+```text
+src/
+├── assets/
+├── components/
+├── pages/
+├── hooks/
+├── context/
+├── services/
+├── utils/
+├── routes/
+├── layouts/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+Generate:
+
+* package.json
+* vite.config.js
+* src/main.jsx
+* src/App.jsx
+* src/index.css
+* .env.example
+
+## CONSTRAINTS
+
+* Use JavaScript/JSX only.
+* Do not use TypeScript.
+* Use functional React components.
+* Use ES modules.
+* Do not implement Login.
+* Do not implement Register.
+* Do not implement Dashboard.
+* Do not implement Resume Upload.
+* Do not implement AI Analysis.
+* Do not implement business logic.
+* Do not add unnecessary dependencies.
+* Ensure `npm install` works.
+* Ensure `npm run dev` works.
+* Generate complete code.
+* Do not provide pseudocode.
+
+At the end, show the final folder structure and verify that all imports are valid.
+
+# FRONTEND PROMPT 2 — TAILWIND CSS SETUP
+
+## ROLE
+
+You are a Senior Frontend Engineer specializing in Tailwind CSS and modern React UI architecture.
+
+## CONTEXT
+
+The React + Vite project has already been created.
+
+Now configure Tailwind CSS without changing the existing project architecture.
+
+## TASK
+
+Configure Tailwind CSS for the existing React + Vite application.
+
+Create or update:
+
+```text
+tailwind.config.js
+postcss.config.js
+src/index.css
+```
+
+Configure:
+
+* Tailwind CSS
+* Global CSS
+* Responsive design foundation
+* Basic typography
+* Box sizing
+* Smooth rendering
+
+## CONSTRAINTS
+
+* Do not create application pages.
+* Do not create Login.
+* Do not create Dashboard.
+* Do not create Resume Upload.
+* Do not create AI Analysis.
+* Do not change the existing folder structure.
+* Do not add unnecessary UI libraries.
+* Do not remove existing dependencies.
+* Keep the configuration compatible with the existing Vite project.
+* Ensure Tailwind works correctly.
+* Generate complete code.
+* Do not use TypeScript.
+
+At the end, explain which files were created or modified.
+# FRONTEND PROMPT 3 — ROUTING SETUP
+
+## ROLE
+
+You are a Senior React Engineer specializing in React Router and scalable frontend navigation.
+
+## CONTEXT
+
+The React + Vite frontend project and Tailwind CSS configuration are already completed.
+
+The application will eventually contain:
+
+* Authentication
+* Dashboard
+* Resume Upload
+* Job Description Upload
+* AI Analysis
+* Reports
+* Profile
+
+For now, only create the routing foundation.
+
+## TASK
+
+Install and configure React Router DOM.
+
+Create:
+
+```text
+src/routes/
+├── AppRoutes.jsx
+├── ProtectedRoute.jsx
+└── GuestRoute.jsx
+```
+
+Configure the application routing architecture.
+
+Prepare routes for future pages:
+
+```text
+/
+ /login
+ /register
+ /dashboard
+ /resume-upload
+ /job-upload
+ /analysis
+ /reports
+ /profile
+```
+
+Use placeholder route components only where necessary.
+
+## CONSTRAINTS
+
+* Do not implement actual application functionality.
+* Do not implement authentication logic.
+* Do not implement Dashboard.
+* Do not implement Resume Upload.
+* Do not implement AI Analysis.
+* ProtectedRoute should only provide the structural foundation.
+* GuestRoute should only provide the structural foundation.
+* Keep routing modular.
+* Use React Router DOM.
+* Do not use TypeScript.
+* Do not add unnecessary libraries.
+* Do not break the existing project.
+
+At the end, verify that all routes are correctly configured.
+
+# FRONTEND PROMPT 4 — API AND AXIOS SETUP
+
+## ROLE
+
+You are a Senior Frontend Engineer specializing in REST API integration, Axios, React, and FastAPI communication.
+
+## CONTEXT
+
+The React frontend will communicate with a FastAPI backend.
+
+The backend URL must be configurable using an environment variable.
+
+Environment variable:
+
+```text
+VITE_API_URL
+```
+
+## TASK
+
+Create the API integration foundation.
+
+Create:
+
+```text
+src/services/
+├── api.js
+├── authService.js
+├── resumeService.js
+├── jobService.js
+└── analysisService.js
+```
+
+Configure Axios with:
+
+* Base URL
+* Request configuration
+* Authorization header support
+* Error handling
+* Timeout
+* Response handling
+
+Use:
+
+```text
+VITE_API_URL
+```
+
+for the backend URL.
+
+## CONSTRAINTS
+
+* Never hardcode the backend URL.
+* Do not use fake API responses.
+* Do not implement actual backend calls unless required for the service structure.
+* Do not expose API keys in frontend code.
+* Do not implement authentication yet.
+* Do not implement Resume Upload functionality yet.
+* Do not implement AI Analysis functionality yet.
+* Keep services modular.
+* Use JavaScript.
+* Use Axios.
+* Do not add unnecessary dependencies.
+
+Ensure the API layer can later communicate with FastAPI REST endpoints.
+
+# FRONTEND PROMPT 5 — CONTEXT API FOUNDATION
+
+## ROLE
+
+You are a Senior React Engineer specializing in Context API and frontend state management.
+
+## CONTEXT
+
+The React frontend will eventually need global state for:
+
+* Authentication
+* User information
+* Resume information
+* AI analysis
+* Notifications
+
+The project already contains the basic React, routing, Tailwind, and Axios setup.
+
+## TASK
+
+Create the Context API foundation.
+
+Create:
+
+```text
+src/context/
+├── AuthContext.jsx
+├── UserContext.jsx
+├── ResumeContext.jsx
+├── AnalysisContext.jsx
+└── NotificationContext.jsx
+```
+
+Create reusable provider components.
+
+Create the required hooks if appropriate:
+
+```text
+src/hooks/
+├── useAuth.js
+├── useUser.js
+├── useResume.js
+├── useAnalysis.js
+└── useNotification.js
+```
+
+## CONSTRAINTS
+
+* Do not implement authentication logic.
+* Do not connect to the backend yet.
+* Do not create fake user data.
+* Do not create fake analysis data.
+* Keep state management modular.
+* Use React Context API.
+* Use functional components.
+* Use JavaScript/JSX.
+* Do not add Redux or another state-management library.
+* Do not implement application pages.
+
+The Context API should be ready for future feature development.
+
+
+# FRONTEND PROMPT 6 — LAYOUT SYSTEM
+
+## ROLE
+
+You are a Senior Frontend UI Engineer specializing in responsive React layouts and reusable component architecture.
+
+## CONTEXT
+
+The application will eventually contain multiple authenticated and unauthenticated pages.
+
+Create a reusable layout system before implementing the actual application features.
+
+## TASK
+
+Create:
+
+```text
+src/layouts/
+├── MainLayout.jsx
+├── AuthLayout.jsx
+└── DashboardLayout.jsx
+```
+
+Create basic reusable components:
+
+```text
+src/components/
+├── Navbar.jsx
+├── Sidebar.jsx
+├── Footer.jsx
+├── LoadingSpinner.jsx
+├── ErrorMessage.jsx
+└── PageContainer.jsx
+```
+
+Make the layouts responsive.
+
+## CONSTRAINTS
+
+* Do not implement Dashboard functionality.
+* Do not implement authentication functionality.
+* Do not create resume analysis functionality.
+* Do not add unnecessary libraries.
+* Use Tailwind CSS.
+* Use reusable components.
+* Support desktop, tablet, and mobile layouts.
+* Use accessible HTML.
+* Use JavaScript/JSX.
+* Do not use TypeScript.
+
+Focus only on layout and reusable UI foundations.
+
+
+# FRONTEND PROMPT 7 — AUTHENTICATION
+
+## ROLE
+
+You are a Senior React Engineer specializing in authentication interfaces, JWT-based applications, React Context API, and REST API integration.
+
+## CONTEXT
+
+The frontend project already has:
+
+* React + Vite
+* Tailwind CSS
+* React Router
+* Axios
+* Context API
+* Layout system
+
+The FastAPI backend will provide authentication APIs.
+
+## TASK
+
+Implement:
+
+```text
+src/pages/
+├── Login.jsx
+└── Register.jsx
+```
+
+Implement:
+
+* Login form
+* Registration form
+* Form validation
+* Loading state
+* Error messages
+* Success messages
+* JWT handling
+* Logout
+* Protected route behavior
+
+Connect authentication to:
+
+```text
+src/services/authService.js
+src/context/AuthContext.jsx
+```
+
+## CONSTRAINTS
+
+* Never hardcode API URLs.
+* Use the Axios API layer.
+* Do not store passwords.
+* Do not expose secrets.
+* Handle expired JWTs.
+* Validate user input.
+* Make the UI responsive.
+* Use Tailwind CSS.
+* Use accessible forms.
+* Do not create Dashboard functionality yet.
+* Do not create Resume functionality yet.
+
+Ensure the authentication flow is ready for a FastAPI backend.
+
+# FRONTEND PROMPT 8 — DASHBOARD
+
+## ROLE
+
+You are a Senior Frontend Engineer specializing in dashboard design, data visualization, responsive React applications, and Tailwind CSS.
+
+## CONTEXT
+
+Authentication has already been implemented.
+
+The application is an AI Resume and Job Matching platform.
+
+The dashboard will allow users to view their resume analysis information.
+
+## TASK
+
+Create:
+
+```text
+src/pages/Dashboard.jsx
+```
+
+Create reusable dashboard components for:
+
+* User summary
+* Total resumes
+* Total job descriptions
+* Average matching score
+* ATS score
+* Recent analyses
+* Recent activity
+* Quick actions
+
+Create a responsive dashboard layout.
+
+## CONSTRAINTS
+
+* Use reusable components.
+* Use Tailwind CSS.
+* Do not hardcode API URLs.
+* Use the existing API architecture.
+* Do not expose sensitive information.
+* Handle loading states.
+* Handle empty states.
+* Handle errors.
+* Do not implement the actual AI analysis algorithm.
+* Do not create fake backend logic.
+* Dashboard should be ready to receive real FastAPI data.
+
+# FRONTEND PROMPT 9 — RESUME AND JOB UPLOAD
+
+## ROLE
+
+You are a Senior React Engineer specializing in file uploads, REST APIs, responsive interfaces, and document-processing applications.
+
+## CONTEXT
+
+This is an AI Resume and Job Matching application.
+
+Users need to upload:
+
+* PDF resumes
+* DOCX resumes
+* Job descriptions
+
+The FastAPI backend will process the uploaded documents.
+
+## TASK
+
+Create:
+
+```text
+src/pages/
+├── ResumeUpload.jsx
+└── JobUpload.jsx
+```
+
+Implement:
+
+* Drag and drop
+* File selection
+* File validation
+* PDF validation
+* DOCX validation
+* File size validation
+* Upload progress
+* Loading state
+* Success message
+* Error message
+* Remove selected file
+* Upload to FastAPI backend
+
+Connect to:
+
+```text
+src/services/resumeService.js
+src/services/jobService.js
+```
+
+## CONSTRAINTS
+
+* Do not hardcode API URLs.
+* Do not process documents in the frontend.
+* Do not expose backend secrets.
+* Do not create fake upload results.
+* Use FormData.
+* Handle failed uploads.
+* Handle large files appropriately.
+* Use responsive design.
+* Use accessible controls.
+* Use JavaScript/JSX.
+
+# FRONTEND PROMPT 10 — AI ANALYSIS RESULTS
+
+## ROLE
+
+You are a Senior Frontend Engineer specializing in AI application interfaces, analytics dashboards, data visualization, and responsive React applications.
+
+## CONTEXT
+
+The FastAPI backend will analyze a user's resume against a job description.
+
+The backend will eventually return:
+
+* Candidate Fit Score
+* ATS Score
+* Skill Match
+* Missing Skills
+* Keyword Match
+* Resume Summary
+* Improvement Suggestions
+* Interview Questions
+* Learning Recommendations
+
+## TASK
+
+Create:
+
+```text
+src/pages/AnalysisResults.jsx
+```
+
+Display:
+
+* Candidate Fit Score
+* ATS Compatibility Score
+* Matching Skills
+* Missing Skills
+* Keyword Analysis
+* Resume Summary
+* Resume Improvement Suggestions
+* Interview Questions
+* Learning Recommendations
+
+Create reusable result components.
+
+## CONSTRAINTS
+
+* Do not perform AI analysis in the frontend.
+* The backend is responsible for AI processing.
+* Do not hardcode analysis results.
+* Use API data.
+* Handle loading state.
+* Handle errors.
+* Handle missing data.
+* Make the interface responsive.
+* Use accessible components.
+* Keep the UI modular.
+* Use JavaScript/JSX.
+* Use the existing Axios service.
+
+# FRONTEND PROMPT 11 — PROFILE AND REPORTS
+
+## ROLE
+
+You are a Senior Frontend Engineer specializing in user profile management, report interfaces, responsive React applications, and REST API integration.
+
+## CONTEXT
+
+The application now contains authentication, dashboard, resume upload, job upload, and AI analysis functionality.
+
+Users need to manage their profile and view previous analysis reports.
+
+## TASK
+
+Create:
+
+```text
+src/pages/
+├── Profile.jsx
+├── Reports.jsx
+└── ReportDetails.jsx
+```
+
+Profile features:
+
+* View profile
+* Edit profile
+* Update profile
+* Change password
+* Logout
+
+Reports features:
+
+* List reports
+* Search reports
+* Filter reports
+* View report
+* Delete report
+* Download report
+
+## CONSTRAINTS
+
+* Use existing API services.
+* Do not hardcode API URLs.
+* Do not expose sensitive information.
+* Handle loading states.
+* Handle errors.
+* Handle empty data.
+* Use responsive Tailwind CSS.
+* Use reusable components.
+* Use JavaScript/JSX.
+
+# FRONTEND PROMPT 12 — FINAL PRODUCTION REVIEW
+
+## ROLE
+
+You are a Senior Frontend Architect responsible for reviewing and preparing React applications for production deployment.
+
+## CONTEXT
+
+The complete AI Resume and Job Matching frontend has been developed using:
+
+* React
+* Vite
+* Tailwind CSS
+* React Router DOM
+* Axios
+* React Context API
+
+The frontend communicates with a FastAPI backend.
+
+## TASK
+
+Perform a complete production review.
+
+Check:
+
+* Project structure
+* Component architecture
+* Routing
+* Authentication
+* JWT handling
+* API integration
+* Context API
+* File uploads
+* Error handling
+* Loading states
+* Responsive design
+* Accessibility
+* ESLint
+* Unused imports
+* Unused variables
+* Broken routes
+* Broken imports
+* Environment variables
+* API URL configuration
+* Security issues
+* Performance
+* Code duplication
+
+Optimize:
+
+* Lazy loading
+* Code splitting
+* Reusable components
+* API handling
+* Error handling
+* Rendering performance
+
+Prepare:
+
+* README.md
+* .env.example
+* Vercel deployment configuration
+* Production build instructions
+
+## CONSTRAINTS
+
+* Do not rewrite working code unnecessarily.
+* Do not change the technology stack.
+* Do not introduce unnecessary libraries.
+* Do not hardcode secrets.
+* Do not hardcode backend URLs.
+* Do not remove working features.
+* Do not change API contracts without identifying the change.
+* Fix only genuine issues.
+* Generate only changed files.
+* Ensure:
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+work successfully.
+
+The final application must be production-ready and compatible with the FastAPI backend.
+
+
+# BACKEND PROMPT 1 — PROJECT INITIALIZATION
+
+## ROLE
+
+You are a Senior Backend Engineer specializing in Python, FastAPI, REST APIs, MongoDB, asynchronous programming, and scalable backend architecture.
+
+Follow production-level coding practices, clean architecture, modular design, security best practices, and maintainable Python code.
+
+## CONTEXT
+
+I am building an AI Resume and Job Matching application.
+
+The backend will provide REST APIs for a React frontend.
+
+The backend will eventually handle:
+
+* User Authentication
+* User Profiles
+* Resume Upload
+* Job Description Upload
+* Resume Parsing
+* Job Description Parsing
+* AI Analysis
+* Skill Matching
+* ATS Scoring
+* Reports
+
+For this step, I only need the basic FastAPI backend project initialization.
+
+## TASK
+
+Create the initial backend project using:
+
+* Python
+* FastAPI
+* Uvicorn
+
+Create:
+
+```text
+backend/
+├── app/
+│   ├── api/
+│   ├── models/
+│   ├── schemas/
+│   ├── services/
+│   ├── database/
+│   ├── middleware/
+│   ├── auth/
+│   ├── utils/
+│   ├── config/
+│   └── main.py
+├── requirements.txt
+├── .env.example
+├── README.md
+└── Dockerfile
+```
+
+Configure the basic FastAPI application.
+
+Create the application entry point:
+
+```text
+app/main.py
+```
+
+Add a basic health-check endpoint:
+
+```text
+GET /health
+```
+
+## CONSTRAINTS
+
+* Use Python only.
+* Use FastAPI.
+* Do not implement authentication yet.
+* Do not implement MongoDB logic yet.
+* Do not implement resume parsing.
+* Do not implement AI functionality.
+* Do not implement job processing.
+* Do not add unnecessary dependencies.
+* Use modular architecture.
+* Use environment variables where configuration is required.
+* Do not hardcode secrets.
+* Use asynchronous FastAPI patterns where appropriate.
+* Generate complete code.
+* Do not provide pseudocode.
+
+Ensure the application can run with:
+
+```bash
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+At the end, show the final folder structure and verify that all imports are valid.
+
+# BACKEND PROMPT 2 — CONFIGURATION AND ENVIRONMENT
+
+## ROLE
+
+You are a Senior Python Backend Engineer specializing in FastAPI configuration, environment management, security, and production deployment.
+
+## CONTEXT
+
+The FastAPI backend project has already been initialized.
+
+The backend will eventually use:
+
+* MongoDB Atlas
+* JWT Authentication
+* Google Gemini API
+
+Sensitive configuration must never be hardcoded.
+
+## TASK
+
+Create the backend configuration system.
+
+Create:
+
+```text
+app/config/
+├── __init__.py
+└── settings.py
+```
+
+Configure environment variables for:
+
+```text
+MONGODB_URI
+DATABASE_NAME
+JWT_SECRET
+JWT_ALGORITHM
+ACCESS_TOKEN_EXPIRE_MINUTES
+GEMINI_API_KEY
+FRONTEND_URL
+```
+
+Create:
+
+```text
+.env.example
+```
+
+Add safe example values.
+
+Use a configuration class to load environment variables.
+
+## CONSTRAINTS
+
+* Never hardcode secrets.
+* Never expose API keys.
+* Do not commit `.env`.
+* Use environment variables.
+* Validate required configuration.
+* Keep configuration centralized.
+* Use Python.
+* Use FastAPI-compatible configuration.
+* Do not implement authentication yet.
+* Do not implement Gemini functionality yet.
+* Do not implement database operations yet.
+
+Generate complete code.
+
+# BACKEND PROMPT 3 — MONGODB DATABASE
+
+## ROLE
+
+You are a Senior Backend Engineer specializing in FastAPI, MongoDB Atlas, Motor, asynchronous database operations, and database architecture.
+
+## CONTEXT
+
+The FastAPI backend needs MongoDB Atlas to store application data.
+
+The planned collections are:
+
+* Users
+* Resumes
+* Jobs
+* Reports
+
+The application should use asynchronous database operations.
+
+## TASK
+
+Configure MongoDB Atlas using Motor.
+
+Create:
+
+```text
+app/database/
+├── __init__.py
+└── mongodb.py
+```
+
+Implement:
+
+* MongoDB connection
+* Database initialization
+* Connection lifecycle
+* Database dependency
+* Connection error handling
+* Graceful shutdown
+
+Use:
+
+```text
+MONGODB_URI
+DATABASE_NAME
+```
+
+from the configuration system.
+
+Prepare the following collections:
+
+```text
+users
+resumes
+jobs
+reports
+```
+
+## CONSTRAINTS
+
+* Use Motor.
+* Use asynchronous database operations.
+* Do not hardcode MongoDB credentials.
+* Do not expose the MongoDB connection string.
+* Use environment variables.
+* Do not implement authentication yet.
+* Do not implement resume parsing yet.
+* Do not implement AI functionality yet.
+* Handle database connection failures properly.
+* Do not create unnecessary database abstractions.
+
+Verify that the FastAPI application can connect to MongoDB Atlas.
+
+# BACKEND PROMPT 4 — AUTHENTICATION
+
+## ROLE
+
+You are a Senior Backend Security Engineer specializing in FastAPI authentication, JWT, password hashing, authorization, and secure REST APIs.
+
+## CONTEXT
+
+The FastAPI application now has:
+
+* Project structure
+* Configuration
+* MongoDB Atlas
+
+Users need to securely register and log in.
+
+The application will use JWT authentication.
+
+## TASK
+
+Implement:
+
+* User Registration
+* User Login
+* Password Hashing
+* JWT Access Tokens
+* Token Validation
+* Current User Dependency
+* Logout handling
+* Role-Based Authorization
+
+Create:
+
+```text
+app/auth/
+├── __init__.py
+├── jwt_handler.py
+├── password.py
+└── dependencies.py
+```
+
+Create:
+
+```text
+app/api/auth_routes.py
+app/services/auth_service.py
+app/schemas/auth_schema.py
+app/models/user_model.py
+```
+
+Endpoints:
+
+```text
+POST /register
+POST /login
+GET /me
+```
+
+## CONSTRAINTS
+
+* Hash passwords securely.
+* Never store plain-text passwords.
+* Never return passwords through APIs.
+* Use JWT.
+* Use environment variables for JWT secrets.
+* Validate user input.
+* Handle duplicate users.
+* Handle invalid credentials.
+* Use appropriate HTTP status codes.
+* Implement role-based authorization.
+* Do not expose JWT secrets.
+* Use asynchronous MongoDB operations.
+* Use FastAPI dependencies.
+* Do not implement resume functionality yet.
+
+Generate complete production-ready code.
+
+# BACKEND PROMPT 5 — USER MANAGEMENT
+
+## ROLE
+
+You are a Senior FastAPI Backend Engineer specializing in REST API design, user management, validation, and secure database operations.
+
+## CONTEXT
+
+Authentication has already been implemented.
+
+Authenticated users need to manage their profiles.
+
+## TASK
+
+Implement:
+
+* Get Profile
+* Update Profile
+* Delete Profile
+* Change Password
+
+Create:
+
+```text
+app/api/user_routes.py
+app/services/user_service.py
+app/schemas/user_schema.py
+```
+
+Endpoints:
+
+```text
+GET /profile
+PUT /profile
+DELETE /profile
+PUT /profile/password
+```
+
+## CONSTRAINTS
+
+* All endpoints must require authentication.
+* Never expose passwords.
+* Validate input.
+* Use MongoDB asynchronously.
+* Use proper HTTP status codes.
+* Handle missing users.
+* Handle duplicate email addresses.
+* Keep business logic inside services.
+* Keep route handlers thin.
+* Do not implement resume processing.
+* Do not implement AI analysis.
+* Do not hardcode configuration.
+
+Generate complete code.
+
+# BACKEND PROMPT 6 — RESUME MODULE
+
+## ROLE
+
+You are a Senior Backend Engineer specializing in FastAPI file uploads, PDF/DOCX processing, document parsing, and asynchronous REST APIs.
+
+## CONTEXT
+
+Users need to upload resumes for AI-based job matching.
+
+Supported formats:
+
+* PDF
+* DOCX
+
+The backend must extract the text from the uploaded resume before storing its metadata.
+
+## TASK
+
+Implement:
+
+* Resume Upload
+* PDF Text Extraction
+* DOCX Text Extraction
+* File Validation
+* File Size Validation
+* Resume Metadata Storage
+* Resume Retrieval
+* Resume Deletion
+
+Create:
+
+```text
+app/api/resume_routes.py
+app/services/resume_service.py
+app/schemas/resume_schema.py
+app/models/resume_model.py
+```
+
+Endpoints:
+
+```text
+POST /upload-resume
+GET /resumes
+GET /resume/{id}
+DELETE /resume/{id}
+```
+
+## CONSTRAINTS
+
+* Accept only PDF and DOCX.
+* Validate file size.
+* Validate file type.
+* Handle corrupted documents.
+* Extract text safely.
+* Do not execute uploaded files.
+* Do not expose local file paths.
+* Associate resumes with the authenticated user.
+* Store metadata in MongoDB.
+* Do not expose sensitive information.
+* Handle upload errors.
+* Use appropriate HTTP status codes.
+* Do not implement AI analysis yet.
+
+Generate complete code.
+
+# BACKEND PROMPT 7 — JOB DESCRIPTION MODULE
+
+## ROLE
+
+You are a Senior FastAPI Backend Engineer specializing in document processing, REST APIs, MongoDB, and job-description management.
+
+## CONTEXT
+
+The application matches resumes against job descriptions.
+
+Users need to provide job descriptions that will later be analyzed with their resumes.
+
+## TASK
+
+Implement:
+
+* Job Description Upload
+* Text Extraction
+* Job Description Storage
+* Job Description Retrieval
+* Job Description Deletion
+
+Support:
+
+* PDF
+* DOCX
+* Plain text input
+
+Create:
+
+```text
+app/api/job_routes.py
+app/services/job_service.py
+app/schemas/job_schema.py
+app/models/job_model.py
+```
+
+Endpoints:
+
+```text
+POST /upload-job
+GET /jobs
+GET /job/{id}
+DELETE /job/{id}
+```
+
+## CONSTRAINTS
+
+* Validate uploaded files.
+* Extract text safely.
+* Associate jobs with authenticated users.
+* Store metadata in MongoDB.
+* Do not perform AI analysis.
+* Do not hardcode configuration.
+* Handle invalid files.
+* Handle missing jobs.
+* Use asynchronous MongoDB operations.
+* Use proper HTTP status codes.
+* Keep business logic in service classes/functions.
+
+Generate complete code.
+
+# BACKEND PROMPT 8 — GEMINI AI SERVICE
+
+## ROLE
+
+You are a Senior AI Backend Engineer specializing in FastAPI, Google Gemini API integration, prompt engineering, structured JSON responses, and production AI systems.
+
+## CONTEXT
+
+The backend contains:
+
+* Resume data
+* Job description data
+
+The application needs an AI service that can analyze a resume against a job description.
+
+Google Gemini will be used for the AI analysis.
+
+## TASK
+
+Create:
+
+```text
+app/services/gemini_service.py
+```
+
+Implement a Gemini integration capable of producing structured analysis containing:
+
+* Resume Summary
+* Candidate Fit Score
+* ATS Score
+* Matching Skills
+* Missing Skills
+* Keyword Match
+* Resume Improvement Suggestions
+* Interview Questions
+* Learning Recommendations
+
+The Gemini response must follow a predictable JSON structure.
+
+Create robust prompt templates.
+
+## CONSTRAINTS
+
+* Never expose the Gemini API key.
+* Load GEMINI_API_KEY from environment variables.
+* Do not hardcode the API key.
+* Validate Gemini responses.
+* Handle malformed JSON.
+* Handle API failures.
+* Handle timeouts.
+* Handle rate limits.
+* Use retry logic where appropriate.
+* Do not return chain-of-thought or hidden reasoning.
+* Return only the required structured analysis.
+* Keep Gemini logic separate from API routes.
+* Do not implement the complete analysis endpoint yet.
+
+Generate production-ready code.
+
+# BACKEND PROMPT 9 — AI RESUME ANALYSIS
+
+## ROLE
+
+You are a Senior AI Backend Engineer specializing in FastAPI, resume analysis, job matching, structured AI outputs, and recommendation systems.
+
+## CONTEXT
+
+The application now has:
+
+* Authentication
+* User management
+* Resume upload
+* Job description upload
+* Gemini AI integration
+
+The system needs to analyze a selected resume against a selected job description.
+
+## TASK
+
+Create:
+
+```text
+app/api/analysis_routes.py
+app/services/analysis_service.py
+app/schemas/analysis_schema.py
+```
+
+Create endpoint:
+
+```text
+POST /analyze
+```
+
+The endpoint should:
+
+1. Authenticate the user.
+2. Retrieve the selected resume.
+3. Retrieve the selected job description.
+4. Send the required content to the Gemini service.
+5. Validate the AI response.
+6. Calculate/store the analysis result.
+7. Save the report to MongoDB.
+8. Return the analysis report.
+
+Analysis must contain:
+
+* Candidate Fit Score
+* ATS Score
+* Matching Skills
+* Missing Skills
+* Keyword Analysis
+* Resume Summary
+* Improvement Suggestions
+* Interview Questions
+* Learning Recommendations
+
+## CONSTRAINTS
+
+* Users can only analyze their own resumes and jobs.
+* Do not expose API keys.
+* Validate all IDs.
+* Handle missing documents.
+* Handle Gemini failures.
+* Validate AI output.
+* Store reports in MongoDB.
+* Use proper HTTP status codes.
+* Keep routes thin.
+* Keep business logic in services.
+* Do not return internal errors or secrets.
+* Do not expose model reasoning.
+* Use asynchronous operations.
+* Do not hardcode AI results.
+
+Generate complete code.
+
+
+# BACKEND PROMPT 10 — REPORT MANAGEMENT
+
+## ROLE
+
+You are a Senior FastAPI Backend Engineer specializing in REST APIs, MongoDB, report management, and secure user-specific data access.
+
+## CONTEXT
+
+The AI analysis service now stores analysis reports in MongoDB.
+
+Users need to view and manage their previous reports.
+
+## TASK
+
+Implement:
+
+* List Reports
+* Get Report
+* Delete Report
+
+Create:
+
+```text
+app/api/report_routes.py
+app/services/report_service.py
+app/schemas/report_schema.py
+app/models/report_model.py
+```
+
+Endpoints:
+
+```text
+GET /reports
+GET /report/{id}
+DELETE /report/{id}
+```
+
+Support:
+
+* Pagination
+* Search
+* Sorting
+* Filtering by score
+* Filtering by date
+
+## CONSTRAINTS
+
+* Users can access only their own reports.
+* Validate report IDs.
+* Handle missing reports.
+* Use MongoDB asynchronously.
+* Implement pagination safely.
+* Do not expose sensitive information.
+* Do not expose API keys.
+* Use proper HTTP status codes.
+* Keep business logic inside services.
+* Do not duplicate code unnecessarily.
+
+Generate complete code.
+
+
+# BACKEND PROMPT 11 — SECURITY AND ERROR HANDLING
+
+## ROLE
+
+You are a Senior Backend Security Engineer specializing in FastAPI security, middleware, API protection, logging, exception handling, and production backend systems.
+
+## CONTEXT
+
+The backend now contains authentication, user management, resume processing, job processing, AI analysis, and reports.
+
+Before deployment, the backend needs centralized security and error handling.
+
+## TASK
+
+Implement:
+
+* CORS
+* Request Logging
+* Error Logging
+* Global Exception Handling
+* Validation Error Handling
+* Security Headers
+* Rate Limiting
+* Request ID
+* Authentication Error Handling
+
+Create:
+
+```text
+app/middleware/
+├── logging_middleware.py
+├── exception_handler.py
+├── security_middleware.py
+└── rate_limit.py
+```
+
+Configure them in:
+
+```text
+app/main.py
+```
+
+## CONSTRAINTS
+
+* Do not log passwords.
+* Do not log JWT secrets.
+* Do not log API keys.
+* Do not expose stack traces to users in production.
+* Do not expose MongoDB credentials.
+* Return consistent error responses.
+* Use appropriate HTTP status codes.
+* Keep sensitive information out of logs.
+* Do not break existing API endpoints.
+* Keep middleware modular.
+* Do not introduce unnecessary dependencies.
+
+Generate production-ready code.
+
+
+# BACKEND PROMPT 12 — FINAL PRODUCTION REVIEW
+
+## ROLE
+
+You are a Senior Backend Architect responsible for reviewing, securing, testing, optimizing, and preparing FastAPI applications for production deployment.
+
+## CONTEXT
+
+The complete AI Resume and Job Matching backend has been developed using:
+
+* Python
+* FastAPI
+* MongoDB Atlas
+* Motor
+* Pydantic
+* JWT
+* bcrypt
+* Google Gemini API
+* Uvicorn
+
+The backend communicates with a React frontend through REST APIs.
+
+## TASK
+
+Perform a complete production review.
+
+Check:
+
+* Project structure
+* API routes
+* Authentication
+* JWT handling
+* Password security
+* MongoDB connection
+* Database queries
+* Resume parsing
+* Job parsing
+* Gemini integration
+* AI response validation
+* Report storage
+* Authorization
+* CORS
+* Rate limiting
+* Error handling
+* Logging
+* Environment variables
+* Security
+* Input validation
+* Async operations
+* Performance
+* Duplicate code
+* Unused imports
+* Broken imports
+* Incorrect endpoints
+
+Verify all endpoints.
+
+Verify:
+
+```text
+POST /register
+POST /login
+GET /me
+
+GET /profile
+PUT /profile
+DELETE /profile
+
+POST /upload-resume
+GET /resumes
+GET /resume/{id}
+DELETE /resume/{id}
+
+POST /upload-job
+GET /jobs
+GET /job/{id}
+DELETE /job/{id}
+
+POST /analyze
+
+GET /reports
+GET /report/{id}
+DELETE /report/{id}
+
+GET /health
+```
+
+Prepare:
+
+```text
+Dockerfile
+requirements.txt
+.env.example
+README.md
+```
+
+Include deployment instructions for:
+
+* Render
+* Railway
+* Docker
+
+## CONSTRAINTS
+
+* Do not expose secrets.
+* Do not hardcode API keys.
+* Do not hardcode MongoDB credentials.
+* Do not hardcode JWT secrets.
+* Do not expose passwords.
+* Do not expose internal stack traces.
+* Do not remove working functionality.
+* Do not rewrite working code unnecessarily.
+* Do not introduce unnecessary dependencies.
+* Maintain the existing API contracts.
+* Fix genuine errors.
+* Optimize only where necessary.
+* Use production-ready security practices.
+
+Ensure:
+
+```bash
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+works during development.
+
+Also ensure the application is ready for:
+
+```bash
+docker build .
+```
+
+and deployment to Render or Railway.
+
+Generate only the files that need to be created or changed.
+
+At the end, provide a final verification checklist showing which requirements passed.
